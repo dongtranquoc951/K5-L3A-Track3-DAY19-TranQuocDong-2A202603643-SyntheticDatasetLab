@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "records_rechecked": 160,
+  "accepted_rechecked": 7,
+  "raw_sha256": "ea8d0f860907b5e61df09368583d380bec85b2ca80b45c54e05f1e3ed533647d",
+  "code_matches_manifest": true,
+  "note": "Recomputes saved outputs; does not independently attest model origin."
+}

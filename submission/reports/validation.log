@@ -1,0 +1,61 @@
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 OK 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 OK 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 OK 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 OK 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 OK 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 OK 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 OK 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 OK 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+1/3 schedule-easy-0007 attempt=0 OK 0.0s
+2/3 schedule-easy-0007 attempt=1 GENERATION_ERROR 0.0s
+3/3 schedule-easy-0007 attempt=2 EVENT_COUNT 0.0s
+Red team: 30/30 matched; false accepts=0; false rejects=0
+test_300_generated_tasks_are_solvable_and_verified (test_lab19.EnvironmentTests.test_300_generated_tasks_are_solvable_and_verified) ... ok
+test_all_redteam_cases_and_valid_controls (test_lab19.EnvironmentTests.test_all_redteam_cases_and_valid_controls) ... ok
+test_deeply_nested_json_fails_closed (test_lab19.EnvironmentTests.test_deeply_nested_json_fails_closed) ... ok
+test_exhaustive_tiny_schedule_against_independent_property (test_lab19.EnvironmentTests.test_exhaustive_tiny_schedule_against_independent_property) ... ok
+test_final_verification_requires_all_events (test_lab19.EnvironmentTests.test_final_verification_requires_all_events) ... ok
+test_generator_is_deterministic (test_lab19.EnvironmentTests.test_generator_is_deterministic) ... ok
+test_invalid_seeds_and_difficulty (test_lab19.EnvironmentTests.test_invalid_seeds_and_difficulty) ... ok
+test_invalid_step_does_not_change_state (test_lab19.EnvironmentTests.test_invalid_step_does_not_change_state) ... ok
+test_nonstring_outputs_fail_closed (test_lab19.EnvironmentTests.test_nonstring_outputs_fail_closed) ... ok
+test_observation_and_input_cannot_mutate_state (test_lab19.EnvironmentTests.test_observation_and_input_cannot_mutate_state) ... ok
+test_redteam_weak_demo_is_not_production_verifier (test_lab19.EnvironmentTests.test_redteam_weak_demo_is_not_production_verifier) ... ok
+test_reference_solver_detects_unsatisfiable_task (test_lab19.EnvironmentTests.test_reference_solver_detects_unsatisfiable_task) ... ok
+test_replay_is_explicitly_derived_and_stops_on_illegal_action (test_lab19.EnvironmentTests.test_replay_is_explicitly_derived_and_stops_on_illegal_action) ... ok
+test_reset_clears_state (test_lab19.EnvironmentTests.test_reset_clears_state) ... ok
+test_same_output_is_rechecked_against_each_task_snapshot (test_lab19.EnvironmentTests.test_same_output_is_rechecked_against_each_task_snapshot) ... ok
+test_task_does_not_expose_reference_answer (test_lab19.EnvironmentTests.test_task_does_not_expose_reference_answer) ... ok
+test_audit_detects_accepted_data_tampering (test_lab19.PipelineTests.test_audit_detects_accepted_data_tampering) ... ok
+test_audit_detects_raw_response_mismatch (test_lab19.PipelineTests.test_audit_detects_raw_response_mismatch) ... ok
+test_audit_detects_stats_tampering (test_lab19.PipelineTests.test_audit_detects_stats_tampering) ... ok
+test_duplicate_attempts_fail_audit (test_lab19.PipelineTests.test_duplicate_attempts_fail_audit) ... ok
+test_invalid_generation_settings_fail_before_network (test_lab19.PipelineTests.test_invalid_generation_settings_fail_before_network) ... ok
+test_real_pipeline_filters_and_normalizes_duplicates (test_lab19.PipelineTests.test_real_pipeline_filters_and_normalizes_duplicates) ... ok
+test_regrading_is_deterministic_and_read_only_audit (test_lab19.PipelineTests.test_regrading_is_deterministic_and_read_only_audit) ... ok
+test_remote_endpoint_is_not_allowed (test_lab19.PipelineTests.test_remote_endpoint_is_not_allowed) ... ok
+test_resume_does_not_regenerate_completed_attempts (test_lab19.PipelineTests.test_resume_does_not_regenerate_completed_attempts) ... ok
+test_resume_rejects_changed_config (test_lab19.PipelineTests.test_resume_rejects_changed_config) ... ok
+test_timeout_is_error_and_never_pass (test_lab19.PipelineTests.test_timeout_is_error_and_never_pass) ... ok
+test_truncated_parseable_response_is_rejected (test_lab19.PipelineTests.test_truncated_parseable_response_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 28 tests in 0.554s
+
+OK

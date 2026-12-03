@@ -1,0 +1,174 @@
+{
+  "verifier_version": "schedule-v1.0.0",
+  "tasks": 20,
+  "planned_attempts": 160,
+  "attempts": 160,
+  "complete": true,
+  "completed_responses": 160,
+  "generation_errors": 0,
+  "passes_before_dedupe": 10,
+  "failed_outputs": 150,
+  "accepted_after_dedupe": 7,
+  "duplicates_removed": 3,
+  "rejected_total": 153,
+  "pass_rate_all_attempts": 0.0625,
+  "pass_rate_completed_responses": 0.0625,
+  "tasks_with_pass": 5,
+  "tasks_with_pass_and_fail": 5,
+  "rejection_reasons": {
+    "ACTION_SCHEMA": 3,
+    "CAPACITY": 5,
+    "DUPLICATE_EVENT": 1,
+    "DUPLICATE_VALID_SCHEDULE": 3,
+    "EVENT_COUNT": 89,
+    "EVENT_UNAVAILABLE": 27,
+    "INVALID_JSON": 8,
+    "OUTPUT_SCHEMA": 1,
+    "ROOM_NOT_ALLOWED": 15,
+    "TEACHER_CONFLICT": 1
+  },
+  "per_task": [
+    {
+      "task_id": "schedule-easy-0100",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0101",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0102",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0103",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0104",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0105",
+      "attempts": 8,
+      "passes": 2,
+      "failed_outputs": 6,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0106",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0107",
+      "attempts": 8,
+      "passes": 3,
+      "failed_outputs": 5,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0108",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0109",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0110",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0111",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0112",
+      "attempts": 8,
+      "passes": 1,
+      "failed_outputs": 7,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0113",
+      "attempts": 8,
+      "passes": 1,
+      "failed_outputs": 7,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0114",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0115",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0116",
+      "attempts": 8,
+      "passes": 3,
+      "failed_outputs": 5,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0117",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0118",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0119",
+      "attempts": 8,
+      "passes": 0,
+      "failed_outputs": 8,
+      "errors": 0
+    }
+  ],
+  "raw_sha256": "ea8d0f860907b5e61df09368583d380bec85b2ca80b45c54e05f1e3ed533647d",
+  "tasks_sha256": "a489972de51f71192d99623e41e7cad6238676a41491a1179e2449af1769599a"
+}

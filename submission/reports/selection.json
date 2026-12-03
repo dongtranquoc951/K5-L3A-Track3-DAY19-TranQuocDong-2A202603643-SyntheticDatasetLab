@@ -1,0 +1,26 @@
+{
+  "decided_at_utc": "2026-12-03T04:56:45.601332+00:00",
+  "main": {
+    "difficulty": "easy",
+    "tasks": 20,
+    "attempts_per_task": 8,
+    "seed_start": 100,
+    "temperature": 0.8,
+    "max_tokens": 384
+  },
+  "reason": "Medium pilot: 0/30 PASS. Easy pilot: 3/30 PASS and 2 mixed-outcome tasks. Keep constraints intact; increase attempts per task to 8. Main seeds are fixed before observing main outputs.",
+  "pilot_evidence": {
+    "pilot-medium": {
+      "attempts": 30,
+      "passes_before_dedupe": 0,
+      "tasks_with_pass_and_fail": 0,
+      "raw_sha256": "3221defff987ae6b89e7a72d59c520e4e4404f66e8409acf298e208d3b1f00c8"
+    },
+    "pilot-easy": {
+      "attempts": 30,
+      "passes_before_dedupe": 3,
+      "tasks_with_pass_and_fail": 2,
+      "raw_sha256": "cfbba0f26175fd4893a162e05fb601227c56f14960d39ef93f19864271548c3a"
+    }
+  }
+}

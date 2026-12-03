@@ -1,0 +1,102 @@
+{
+  "verifier_version": "schedule-v1.0.0",
+  "tasks": 10,
+  "planned_attempts": 30,
+  "attempts": 30,
+  "complete": true,
+  "completed_responses": 30,
+  "generation_errors": 0,
+  "passes_before_dedupe": 0,
+  "failed_outputs": 30,
+  "accepted_after_dedupe": 0,
+  "duplicates_removed": 0,
+  "rejected_total": 30,
+  "pass_rate_all_attempts": 0.0,
+  "pass_rate_completed_responses": 0.0,
+  "tasks_with_pass": 0,
+  "tasks_with_pass_and_fail": 0,
+  "rejection_reasons": {
+    "CAPACITY": 1,
+    "EVENT_COUNT": 8,
+    "EVENT_UNAVAILABLE": 6,
+    "INVALID_JSON": 4,
+    "ROOM_CONFLICT": 3,
+    "ROOM_NOT_ALLOWED": 4,
+    "ROOM_UNAVAILABLE": 3,
+    "TEACHER_CONFLICT": 1
+  },
+  "per_task": [
+    {
+      "task_id": "schedule-medium-0000",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0001",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0002",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0003",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0004",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0005",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0006",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0007",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0008",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-medium-0009",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    }
+  ],
+  "raw_sha256": "3221defff987ae6b89e7a72d59c520e4e4404f66e8409acf298e208d3b1f00c8",
+  "tasks_sha256": "5b42849ba63c8306c0c0dea34e10c8b7e89574fbdb4683ec82d198441402bc8a"
+}

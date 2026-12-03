@@ -1,0 +1,101 @@
+{
+  "verifier_version": "schedule-v1.0.0",
+  "tasks": 10,
+  "planned_attempts": 30,
+  "attempts": 30,
+  "complete": true,
+  "completed_responses": 30,
+  "generation_errors": 0,
+  "passes_before_dedupe": 3,
+  "failed_outputs": 27,
+  "accepted_after_dedupe": 3,
+  "duplicates_removed": 0,
+  "rejected_total": 27,
+  "pass_rate_all_attempts": 0.1,
+  "pass_rate_completed_responses": 0.1,
+  "tasks_with_pass": 2,
+  "tasks_with_pass_and_fail": 2,
+  "rejection_reasons": {
+    "CAPACITY": 1,
+    "DUPLICATE_EVENT": 1,
+    "EVENT_COUNT": 13,
+    "EVENT_UNAVAILABLE": 7,
+    "INVALID_JSON": 3,
+    "OUTPUT_SCHEMA": 1,
+    "ROOM_UNAVAILABLE": 1
+  },
+  "per_task": [
+    {
+      "task_id": "schedule-easy-0000",
+      "attempts": 3,
+      "passes": 2,
+      "failed_outputs": 1,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0001",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0002",
+      "attempts": 3,
+      "passes": 1,
+      "failed_outputs": 2,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0003",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0004",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0005",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0006",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0007",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0008",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    },
+    {
+      "task_id": "schedule-easy-0009",
+      "attempts": 3,
+      "passes": 0,
+      "failed_outputs": 3,
+      "errors": 0
+    }
+  ],
+  "raw_sha256": "cfbba0f26175fd4893a162e05fb601227c56f14960d39ef93f19864271548c3a",
+  "tasks_sha256": "f6b8f7b5cec382516a42bfb0ae0e644891c1e16ea1d835c3283702e34528e948"
+}
